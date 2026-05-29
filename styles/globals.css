@@ -1,0 +1,51 @@
+/* El Jannah base styles. Import this once at the app root. */
+@import "../tokens/tokens.css";
+@import "../fonts/fonts.css";
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  font-family: var(--font-body);
+  color: var(--brand-text-body);
+  background: var(--brand-bg-default);
+  font-size: 100%;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .display {
+  font-family: var(--font-display);
+  color: var(--brand-text-primary);
+  line-height: 1.02;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  margin: 0;
+}
+
+h4, h5, h6, .subhead {
+  font-family: var(--font-heading);
+  color: var(--brand-text-primary);
+  font-weight: 600;
+  line-height: 1.1;
+  margin: 0;
+}
+
+a {
+  color: var(--brand-accent-primary);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+:focus-visible {
+  outline: 3px solid var(--brand-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Dark sections: wrap any block in [data-brand-mode="dark"] to flip the semantic
+ * aliases. Charcoal background, white type — El Jannah's signature contrast. */
+[data-brand-mode="dark"] {
+  color: var(--brand-text-body);
+  background: var(--brand-bg-default);
+}

@@ -1,0 +1,68 @@
+/* El Jannah typefaces.
+ *
+ * LICENSING NOTE — read before adding files.
+ * El Jannah's brand fonts are commercial, licensed typefaces and are NOT vendored
+ * in this public repo (same posture as Adobe Fonts / any foundry licence):
+ *
+ *   - Vonder                 — display / headlines (the big expressive type)
+ *   - ITC Franklin Gothic Std — subheads (weights: Demi/600, Bold, plus italic)
+ *   - ITC Franklin Gothic Book — body copy (Book/400)
+ *
+ * To self-host: obtain the licensed woff2/woff files from the brand owner, drop them
+ * under fonts/vonder/ and fonts/itc-franklin-gothic/, and uncomment the @font-face
+ * blocks below. One family name per typeface, weights via font-weight — never
+ * "Vonder-Bold" as a family name. Until then, consumers fall back to the stacks at
+ * the bottom of this file, which keep layouts intact and on-tone.
+ */
+
+/* --- Vonder (display) — drop licensed files in fonts/vonder/ and uncomment ---
+@font-face {
+  font-family: "Vonder";
+  src: url("./vonder/vonder.woff2") format("woff2"),
+       url("./vonder/vonder.woff") format("woff");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+/* --- ITC Franklin Gothic (headings + body) — drop licensed files and uncomment ---
+@font-face {
+  font-family: "ITC Franklin Gothic Book";
+  src: url("./itc-franklin-gothic/book.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "ITC Franklin Gothic Std";
+  src: url("./itc-franklin-gothic/demi.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "ITC Franklin Gothic Std";
+  src: url("./itc-franklin-gothic/bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "ITC Franklin Gothic Std";
+  src: url("./itc-franklin-gothic/demi-italic.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+*/
+
+/* Fallback stacks — used until the licensed files are added.
+ * "Anton" / "Oswald" approximate Vonder's tall condensed display energy if loaded
+ * via Google Fonts; otherwise a heavy grotesque. Franklin Gothic falls back to the
+ * system grotesque family, which is visually close. */
+:root {
+  --font-display: "Vonder", "Anton", "Oswald", "Arial Narrow", Impact, sans-serif;
+  --font-heading: "ITC Franklin Gothic Std", "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  --font-body: "ITC Franklin Gothic Book", "Franklin Gothic Book", "Libre Franklin", Arial, sans-serif;
+}

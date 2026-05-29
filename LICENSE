@@ -1,0 +1,28 @@
+El Jannah Brand Assets — Licensing Notes
+========================================
+
+This repository documents the El Jannah brand for use by El Jannah and its
+authorised partners (built and maintained by Jiffi, github.com/jiffi-co). It is
+not an open-source release. All El Jannah brand assets — name, logo, wordmark,
+characters, photography and copy — are the property of El Jannah Charcoal Chicken
+and are used under engagement. Do not reuse outside that context.
+
+Per-asset notes
+---------------
+
+FONTS (licensed — NOT distributed in this repo)
+  - Vonder — display/headline typeface. Commercial licence. Obtain from the
+    licensed source; do not commit the font files to this public repo.
+  - ITC Franklin Gothic Std (Demi/Bold + italics) and ITC Franklin Gothic Book —
+    Monotype/ITC commercial typefaces. Licensed; not redistributed here.
+  fonts/fonts.css references these by family name and provides fallback stacks.
+  To self-host, add the licensed files locally (see fonts/fonts.css) — they remain
+  governed by their foundry licences and must not be published.
+
+LOGO, CHARACTERS, PHOTOGRAPHY
+  Property of El Jannah Charcoal Chicken. The master files are referenced (see each
+  folder's README) and to be supplied by the brand owner. Usage governed by the
+  engagement between El Jannah and Jiffi.
+
+TOKENS, COMPONENTS, EXAMPLES, DOCS
+  Authored for this system. Internal to the El Jannah / Jiffi engagement.

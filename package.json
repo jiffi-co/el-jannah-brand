@@ -1,0 +1,32 @@
+{
+  "name": "@jiffi-co/el-jannah-brand",
+  "version": "0.1.0",
+  "description": "Brand-as-code system for El Jannah — Australia's legendary charcoal chicken.",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tokens": "node scripts/generate-tokens.mjs"
+  },
+  "exports": {
+    "./tokens": "./tokens/tokens.ts",
+    "./tokens.json": "./tokens/tokens.json",
+    "./css": "./tokens/tokens.css",
+    "./tailwind": "./tailwind.preset.ts",
+    "./fonts": "./fonts/fonts.css",
+    "./styles": "./styles/globals.css",
+    "./components/*": "./components/*"
+  },
+  "files": [
+    "tokens",
+    "fonts",
+    "logo",
+    "characters",
+    "illustrations",
+    "imagery",
+    "components",
+    "examples",
+    "styles",
+    "brand"
+  ]
+}
